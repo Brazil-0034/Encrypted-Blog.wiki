@@ -21,4 +21,4 @@ node server.js
 ```
 and visit the port (default is 3000)
 
-https://localhost:3000
+https://localhost:80
